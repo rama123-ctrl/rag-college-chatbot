@@ -1,0 +1,18 @@
+
+question,answer,category
+"What is a college?","A college is an educational institution that provides higher education to students.","General"
+"What courses are offered?","The sample dataset includes B.Tech, BCA, MCA and MBA courses.","Courses"
+"What is B.Tech?","B.Tech is an undergraduate engineering degree program.","Courses"
+"What is BCA?","BCA stands for Bachelor of Computer Applications.","Courses"
+"What is MCA?","MCA stands for Master of Computer Applications.","Courses"
+"What is MBA?","MBA stands for Master of Business Administration.","Courses"
+"What is the admission process?","Students can apply for admission by submitting an application and required documents.","Admission"
+"What documents are required for admission?","Students need educational certificates, identification proof and passport-size photographs.","Admission"
+"What is a library?","A library provides books and learning resources for students.","Facilities"
+"Is computer lab available?","The sample college provides computer lab facilities for practical learning.","Facilities"
+"What is attendance?","Attendance represents the number of classes attended by a student.","General"
+"What is an examination?","An examination evaluates the knowledge and understanding of students.","Examination"
+"What is a semester?","A semester is an academic period in which subjects are taught and assessed.","General"
+"What is a placement?","Placement helps students find employment opportunities after completing their studies.","Placement"
+"What is an internship?","An internship provides students with practical work experience in an organization.","Placement"
+

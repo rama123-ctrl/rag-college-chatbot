@@ -1,0 +1,17 @@
+[
+    "Question: What is a college? Answer: A college is an educational institution that provides higher education to students. Category: General",
+    "Question: What courses are offered? Answer: The sample dataset includes B.Tech, BCA, MCA and MBA courses. Category: Courses",
+    "Question: What is B.Tech? Answer: B.Tech is an undergraduate engineering degree program. Category: Courses",
+    "Question: What is BCA? Answer: BCA stands for Bachelor of Computer Applications. Category: Courses",
+    "Question: What is MCA? Answer: MCA stands for Master of Computer Applications. Category: Courses",
+    "Question: What is MBA? Answer: MBA stands for Master of Business Administration. Category: Courses",
+    "Question: What is the admission process? Answer: Students can apply for admission by submitting an application and required documents. Category: Admission",
+    "Question: What documents are required for admission? Answer: Students need educational certificates, identification proof and passport-size photographs. Category: Admission",
+    "Question: What is a library? Answer: A library provides books and learning resources for students. Category: Facilities",
+    "Question: Is computer lab available? Answer: The sample college provides computer lab facilities for practical learning. Category: Facilities",
+    "Question: What is attendance? Answer: Attendance represents the number of classes attended by a student. Category: General",
+    "Question: What is an examination? Answer: An examination evaluates the knowledge and understanding of students. Category: Examination",
+    "Question: What is a semester? Answer: A semester is an academic period in which subjects are taught and assessed. Category: General",
+    "Question: What is a placement? Answer: Placement helps students find employment opportunities after completing their studies. Category: Placement",
+    "Question: What is an internship? Answer: An internship provides students with practical work experience in an organization. Category: Placement"
+]
